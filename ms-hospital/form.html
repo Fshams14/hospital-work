@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1eaf7;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    form {
+      background-color: #f7e9e9;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      min-height: 500px;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: rgb(38, 38, 38) 2px 2px 5px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="tel"] {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .radio-group {
+      margin-top: 10px;
+    }
+
+    .radio-group label {
+      display: inline;
+      margin-right: 15px;
+      font-weight: normal;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Patient Appointment Form</h2>
+
+  <form action="#" method="post">
+    <div class="form-group">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required placeholder="Enter Your Name">
+    </div>
+
+    <div class="form-group">
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" required placeholder="Enter your Age">
+    </div>
+
+    <div class="form-group">
+      <label for="number">Phone Number:</label>
+      <input type="tel" id="number" name="number" pattern="[0-9]{10}" required placeholder="Enter Your Phone Number">
+    </div>
+
+    <div class="form-group">
+      <label>Patient Type:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="patient_type" value="old" required> Old Patient</label>
+        <label><input type="radio" name="patient_type" value="new"> New Patient</label>
+      </div>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>

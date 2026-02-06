@@ -1,0 +1,42 @@
+.doctors{
+    display: flex;
+    background-color: azure;
+}
+#farhan{
+    font-size: larger;
+    background-color: aquamarine;
+    border-radius: 10%;
+    margin: 3.5%;
+    padding-bottom: 2%;
+}
+#nasir{
+    font-size: larger;
+    background-color: aquamarine;
+     border-radius: 10%;
+     margin: 3.5%;
+    padding-bottom: 2%;
+}
+#faiz{
+    font-size: larger;
+    background-color: aquamarine;
+     border-radius: 10%;
+     margin: 3.5%;
+    padding-bottom: 2%;
+}
+#btn{
+    background-color: rgb(127, 214, 130);
+    margin-left: 29%;
+    margin-top: 7%;
+    font-size: x-large;
+    padding: 3%;
+    border-radius: 16%;
+}
+#img{
+    margin: 10%;
+    height: 250px;
+    width: 400px;
+}
+#btn:hover{
+    background-color: rgb(127, 214, 130);
+    transform: scale(1.1);
+}
